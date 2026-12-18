@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Driswin Kumar — Full Stack Developer &amp; AI Enthusiast</title>
+<meta name="description" content="Driswin Kumar — Full Stack Developer, AI Enthusiast and MERN Developer building intelligent digital products, from EcoLens to NoteForge.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23070A13%22/><text x=%2250%22 y=%2266%22 font-size=%2258%22 text-anchor=%22middle%22 fill=%22%23FF9C6B%22 font-family=%22monospace%22>D</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn-ghost nav-cta">Let's Talk <span aria-hidden="true">↗</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <nav aria-label="Mobile">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+
+  </nav>
+  <a href="#contact" class="btn btn-primary mobile-cta">Let's Talk <span aria-hidden="true">↗</span></a>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Hello, I'm Driswin Kumar</p>
+        <h1 class="hero-title">
+          I build things end-to-end — frontend, backend, and increasingly <span class="accent-text">the AI in between.</span>
+        </h1>
+        <p class="hero-sub">
+          A Computer Science student in Kerala who ships MERN apps and pairs them with practical AI — computer vision, RAG, LLM pipelines — when it genuinely makes the product better.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary magnetic">View My Work <span aria-hidden="true">↗</span></a>
+          <a href="#contact" class="btn btn-outline magnetic">Let's Connect <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-tag"><span class="dot"></span> Currently exploring RAG · LLMs · AI Agents · Computer Vision</p>
+      </div>
+
+      <div class="hero-visual reveal">
+        <svg id="heroSvg" viewBox="0 0 520 520" class="hero-svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFC89B" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FFC89B" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FF7A45"/>
+              <stop offset="100%" stop-color="#FF9C6B"/>
+            </linearGradient>
+          </defs>
+          <circle cx="260" cy="260" r="195" class="orbit orbit-1"/>
+          <circle cx="260" cy="260" r="230" class="orbit orbit-2"/>
+          <g id="linkGroup"></g>
+          <g id="nodeGroup"></g>
+        </svg>
+
+        <div class="hero-photo">
+          <img src="assets/profile.jpg" alt="Driswin Kumar" id="profileImg">
+          <div class="hero-photo-fallback" id="profileFallback">
+            <span>DK</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner about-grid">
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">Still in college. Mostly learning by shipping things that break.</h2>
+      </div>
+
+      <div class="about-body reveal">
+        <p>I'm a CS engineering student who builds full-stack products and, more and more, puts AI at the center of them instead of bolting it on afterward.</p>
+        <p>I work across the stack — UI, APIs, databases, and the AI layer — because understanding all of it is the only way to actually ship something that works.</p>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">MERN</span>
+            <span class="stat-label">Full Stack</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">AI + RAG</span>
+            <span class="stat-label">Current Focus</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Always</span>
+            <span class="stat-label">Learning &amp; Building</span>
+          </div>
+        </div>
+
+        <div class="about-meta">
+          <div class="meta-row"><span>Location</span><span>Kerala, India</span></div>
+          <div class="meta-row"><span>Education</span><span>B.Tech, Computer Science Engineering</span></div>
+          <div class="meta-row"><span>Open to</span><span>Internships · Full Stack Roles · AI/ML Application Roles</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="section-inner">
+      <div class="reveal">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">What I build with.</h2>
+      </div>
+
+      <div class="skills-grid reveal">
+        <div class="skill-cat">
+          <h3>Languages</h3>
+          <div class="chip-row">
+            <span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Java</span><span class="chip">HTML</span><span class="chip">CSS</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3>Frontend</h3>
+          <div class="chip-row">
+            <span class="chip">React</span><span class="chip">Vite</span><span class="chip">Material UI</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3>Backend &amp; Database</h3>
+          <div class="chip-row">
+            <span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">MongoDB</span><span class="chip">MongoDB Atlas</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3>AI / ML</h3>
+          <div class="chip-row">
+            <span class="chip">YOLOv8</span><span class="chip">Google Gemini</span><span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">scikit-learn</span><span class="chip">OpenCV</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3>APIs &amp; Geospatial</h3>
+          <div class="chip-row">
+            <span class="chip">Leaflet.js</span><span class="chip">OpenStreetMap</span><span class="chip">TomTom API</span><span class="chip">Open-Meteo</span>
+          </div>
+        </div>
+        <div class="skill-cat">
+          <h3>Tools</h3>
+          <div class="chip-row">
+            <span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Postman</span><span class="chip">Google Colab</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <div class="reveal projects-head">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2 class="section-title">Things I've built.</h2>
+        </div>
+      </div>
+
+      <div class="project-grid">
+
+
+        <!-- Explainable AI-Enabled IoT Personalized Recommendation System for Residential Energy Management -->
+<article class="project-card project-flagship reveal" data-tilt>
+  <div class="project-visual">
+    <span class="project-flag">Flagship</span>
+    <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+    <img src="assets/screenshots/iot.png" alt="Explainable AI-Enabled IoT Personalized Recommendation System for Residential Energy Management screenshot" loading="lazy"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+    <div class="screenshot-placeholder" style="display:none;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg>
+      <span>Project preview</span>
+    </div>
+  </div>
+  <div class="project-body">
+    <h3 class="project-name">Explainable AI-Enabled IoT Personalized Recommendation System for Residential Energy Management</h3>
+    <p class="project-desc">Built an IoT-based energy management system using ESP32 to track real-time power consumption and room occupancy.</li>
+      Implemented a GRU forecasting model and Explainable AI (SHAP/LIME) to provide transparent, personalized appliance scheduling advice based on Time-of-Day tariffs.</p>
+   
+    <div class="tech-badges">
+      <span class="tech-badge" title="ESP32-S3">Es</span>
+      <span class="tech-badge" title="PZEM-004T">PZ</span>
+      <span class="tech-badge" title="PIR Sensor">PI</span>
+      <span class="tech-badge" title="Relay Module">Ry</span>
+      <span class="tech-badge" title="React Native">RN</span>
+      <span class="tech-badge" title="TensorFlow / Keras">TF</span>
+      <span class="tech-badge" title="SHAP">SH</span>
+      <span class="tech-badge" title="LIME">Li</span>
+      <span class="tech-badge" title="Firebase">Fb</span>
+    </div>
+    <div class="project-links">
+      <a href="https://github.com/Driswin77/IoT-Energy-Management" target="_blank" rel="noopener noreferrer" class="project-link">
+        <svg viewBox="0 0 16 16" class="link-icon" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.94.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+        View Repo
+      </a>
+    </div>
+  </div>
+</article>
+
+        <!-- EcoLens -->
+        <article class="project-card project-flagship reveal" data-tilt>
+          <div class="project-visual">
+            <span class="project-flag">Flagship</span>
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="assets/screenshots/ecolens.png" alt="EcoLens application screenshot" loading="lazy"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="screenshot-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg>
+              <span>EcoLens preview</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">EcoLens</h3>
+            <p class="project-desc">Point a camera at a traffic or environmental violation and EcoLens takes it from there: a YOLOv8 model flags the incident, Gemini writes an evidence-based report, and the case gets routed to the right authority with its location pinned on the map.</p>
+            <div class="tech-badges">
+              <span class="tech-badge" title="React">Re</span>
+              <span class="tech-badge" title="Node.js">Nd</span>
+              <span class="tech-badge" title="Express">Ex</span>
+              <span class="tech-badge" title="MongoDB">Mo</span>
+              <span class="tech-badge" title="YOLOv8">Yo</span>
+              <span class="tech-badge" title="Gemini">Ge</span>
+              <span class="tech-badge" title="Leaflet">Lf</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Driswin77/EcoLens" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 16 16" class="link-icon" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.94.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+                View Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- NoteForge -->
+        <article class="project-card reveal" data-tilt>
+          <div class="project-visual">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="assets/screenshots/noteforge.png" alt="NoteForge application screenshot" loading="lazy"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="screenshot-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+              <span>NoteForge preview</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">NoteForge</h3>
+            <p class="project-desc">Turns lecture slides into studyable notes automatically. Upload a PDF or PPTX deck and Python extracts the raw text, Gemini regroups it into topic sections and rewrites it in plain language, then generates a glossary and a 5-question quiz for every section — exportable to PDF.</p>
+           
+            <div class="tech-badges">
+              <span class="tech-badge" title="React + Vite">Re</span>
+              <span class="tech-badge" title="Node.js">Nd</span>
+              <span class="tech-badge" title="Express">Ex</span>
+              <span class="tech-badge" title="MongoDB Atlas">Mo</span>
+              <span class="tech-badge" title="Python">Py</span>
+              <span class="tech-badge" title="Google Gemini">Ge</span>
+            </div>
+            <div class="project-links">
+              <a href="https://noteforge-pi-drab.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 16 16" class="link-icon" aria-hidden="true"><path fill="currentColor" d="M6.22 8.72a.75.75 0 0 0 1.06 1.06l5.22-5.22v1.69a.75.75 0 0 0 1.5 0v-3.5a.75.75 0 0 0-.75-.75h-3.5a.75.75 0 0 0 0 1.5h1.69L6.22 8.72Z"/><path fill="currentColor" d="M3.5 3A1.5 1.5 0 0 0 2 4.5v8A1.5 1.5 0 0 0 3.5 14h8a1.5 1.5 0 0 0 1.5-1.5V9a.75.75 0 0 0-1.5 0v3.5h-8v-8H7A.75.75 0 0 0 7 3H3.5Z"/></svg>
+                Visit Project
+              </a>
+              <a href="https://github.com/Driswin77/noteforge" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 16 16" class="link-icon" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.94.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+                View Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- DocMind -->
+        <article class="project-card reveal" data-tilt>
+          <div class="project-visual">
+            <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img src="assets/screenshots/docmind.png" alt="DocMind application screenshot" loading="lazy"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+            <div class="screenshot-placeholder" style="display:none;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h5"/></svg>
+              <span>DocMind preview</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-name">DocMind</h3>
+            <p class="project-desc">A retrieval-augmented question-answering system that runs entirely on your own machine. Documents are chunked, embedded, and searched locally, so nothing leaves your device while you get grounded, source-backed answers pulled straight from your files.</p>
+            <div class="tech-badges">
+              <span class="tech-badge" title="Python">Py</span>
+              <span class="tech-badge" title="RAG">RA</span>
+              <span class="tech-badge" title="LLMs">LL</span>
+              <span class="tech-badge" title="Vector Search">Vc</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Driswin77/Docmind" target="_blank" rel="noopener noreferrer" class="project-link">
+                <svg viewBox="0 0 16 16" class="link-icon" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.35c-2.22.48-2.69-1.07-2.69-1.07-.36-.92-.89-1.17-.89-1.17-.72-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.44 1.11.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.94.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>
+                View Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENTLY EXPLORING -->
+  <section class="section section-alt exploring" id="exploring">
+    <canvas id="exploreCanvas" class="explore-canvas" aria-hidden="true"></canvas>
+    <div class="section-inner explore-inner">
+      <p class="eyebrow">Focus</p>
+      <h2 class="section-title reveal">Currently exploring.</h2>
+      <div class="explore-tags reveal">
+        <span>RAG Systems</span>
+        <span>LLM Applications</span>
+        <span>AI Agents</span>
+        <span>Computer Vision</span>
+        <span>Production AI</span>
+        <span>Scalable REST APIs</span>
+        <span>Authentication &amp; Authorization</span>
+        <span>System Design</span>
+        <span>DSA</span>
+      </div>
+    
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="section-inner contact-inner">
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="section-title reveal">Got a project in mind?</h2>
+      <p class="contact-sub reveal">Open to internships, full-stack roles, and AI/ML application work. If any of that overlaps with what you're building, I'd like to hear about it.</p>
+
+      <div class="contact-actions reveal">
+        <a href="mailto:driswin77@gmail.com" class="btn btn-primary magnetic">Email Me <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/driswin-kumar-k-13a829300" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/Driswin77" target="_blank" rel="noopener noreferrer" class="btn btn-outline magnetic">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="contact-direct reveal">
+        <a href="mailto:driswin77@gmail.com">driswin77@gmail.com</a>
+        <span>Kerala, India</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-name">Driswin Kumar</span>
+        <span class="brand-role">Full Stack Developer · AI Enthusiast</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Driswin77" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/driswin-kumar-k-13a829300" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:driswin77@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Driswin Kumar. </span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
